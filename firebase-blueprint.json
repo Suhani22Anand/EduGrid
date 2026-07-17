@@ -1,0 +1,49 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "Stores user account details, gaming history, accumulated XP, and unlocked facts.",
+      "type": "object",
+      "properties": {
+        "username": {
+          "type": "string",
+          "description": "Display name of the user",
+          "maxLength": 50,
+          "pattern": "^[a-zA-Z0-9_\\-\\s]+$"
+        },
+        "email": {
+          "type": "string",
+          "description": "Verified email of the user",
+          "format": "email"
+        },
+        "xp": {
+          "type": "integer",
+          "description": "Accumulated experience points"
+        },
+        "knowledgeVault": {
+          "type": "array",
+          "description": "Collection of saved scientific/historical facts"
+        },
+        "gameHistory": {
+          "type": "array",
+          "description": "List of finished matches and achievements"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["username", "email", "xp"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Individual profiles for authenticated scholars"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "EduGrid",
+  "description": "Smart Tic-Tac-Toe - An educational reimagining of the classic game replacing X and O with knowledge-based categories. Features Atlas Mode, Word Mode, custom categories, AI gameplay, and an interactive Knowledge Vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
